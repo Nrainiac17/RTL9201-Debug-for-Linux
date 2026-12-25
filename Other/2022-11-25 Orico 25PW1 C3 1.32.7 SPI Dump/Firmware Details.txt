@@ -1,0 +1,14 @@
+Its just 1.32.7 we have a windows flashable bin of this already
+so pointess programming it with a CH341
+
+The only change from stock RTL9201R NVRAM
+LED = 0x1 instead of 0x3
+SERIAL = "012345678994" instead of SERIAL = "012345678999"
+
+
+The enclosure i flashed the SPI dump on with a CH341
+to see what firmware build it was 
+had a P25D22H 2 Mbit flash usually they are P25D40H 4 Mbit flash
+i have one or two with P25D80SH 8 Mbit
+so i trimmed it down to 2mbit to flash it its just blank area anyway
+no data was actually removed i have included that here also

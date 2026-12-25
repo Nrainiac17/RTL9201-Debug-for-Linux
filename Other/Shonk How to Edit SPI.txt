@@ -1,0 +1,8 @@
+Flash 1.32.7 setup how you want it
+then dump its spi
+open it in a hex editor like hexcmp
+
+then copy from 04800 to 04860 ish into the factory SPI dump of the build you want to edit
+
+ensure you dont insert extra bytes by accident
+

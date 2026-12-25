@@ -1,0 +1,25 @@
+UTHAI Q5+Q6+Q7
+
+All 3 of my UTHAI models share the same firmware and nvram + serial number
+I have 
+4 x Q5               Firmware 1.32.7 2 Mbit SPI
+6 x Q6               Firmware 1.32.7 2 Mbit SPI
+7 x Q7               Firmware 1.32.7 2 Mbit SPI
+5 x Cofre Disco Duro Firmware 1.33.88 4 Mbit SPI
+2 x UTHAI U25N-L     Firmware 1.34.29 4 Mbit SPI
+
+There is something wrong with 
+Cofre Disco Duro FW Ver : 9.32.74
+FW Build Date : 2023.07.17
+that the enclosure comes with i have 5 of these enclosures
+and the two that i have used the drives randomly disapear
+the RTL9201 is still connected
+
+FW 1.33.88 Fixed it i took a SPI dump of a drive that came with that firmware
+and flashed it onto all of the Cofre Disco Duro's with some mods 
+
+Drive ID Passthrough and such
+
+
+
+
